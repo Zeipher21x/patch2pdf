@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GMA3 DataVersion="2.0.2.0">
+    <Plugin
+        Index="0"
+        Name="Patch2PDF"
+        Author="Blacklist Tech"
+        Version="1.0.0"
+        Path=""
+        UserRights="0"
+    >
+        <ComponentLua
+            Index="0"
+            Name="patch2pdf"
+            FileName="patch2pdf.lua"
+            FilePath=""
+            Installed="No"
+        />
+    </Plugin>
+</GMA3>
